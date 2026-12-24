@@ -19,12 +19,13 @@ public class MainActivity extends Activity {
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
+        settings.setDatabaseEnabled(true);
 
         webView.setWebViewClient(new WebViewClient());
 
         setContentView(webView);
 
-        webView.loadUrl("file:///android_asset/index.html");
+        webView.loadUrl("file:///android_asset/Tadbir.html");
     }
 
     @Override
